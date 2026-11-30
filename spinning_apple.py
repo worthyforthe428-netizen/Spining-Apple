@@ -1,20 +1,17 @@
-#!/usr/bin/env python3
-"""Spinning 3D ASCII apple for the terminal. Ctrl+C to quit."""
 import math, os, sys, time, shutil
 
 SHADES = ".,-~:;=!*#$@"
 
 def apple_surface():
-    """Sample points + normals of an apple (surface of revolution), stem, and leaf."""
     pts = []
-    # Apple body: profile r(t), z(t) for t in [0, pi] (top -> bottom), with dimples.
+    #apple body: profile r(t), z(t) for t in [0, pi] (top -> bottom), with dimples.
     def profile(t):
         s = math.sin(t)
-        r = s * (1.0 + 0.12 * math.cos(t)) * (1 - 0.1 * math.exp(-((t - 0.15) / 0.25) ** 2))
-        z = math.cos(t) * (0.95 - 0.15 * math.cos(t))
+        r = s*(1.0+0.12*math.cos(t))*(1 -0.1 * math.exp(-((t -0.15)/ 0.25) ** 2))
+        z = math.cos(t) * (0.95- 0.15*math.cos(t))
         # dimple at top and bottom
-        z -= 0.25 * math.exp(-(t / 0.35) ** 2)
-        z += 0.12 * math.exp(-((math.pi - t) / 0.35) ** 2)
+        z -= 0.25 * math.exp(-(t/0.35) ** 2)
+        z += 0.12 * math.exp(-((math.pi - t)/0.35) ** 2)
         return r, z
     NT, NU = 160, 400
     for i in range(1, NT):
@@ -61,7 +58,7 @@ def render(pts, A, B, W, H, color):
     zbuf = [[-1e9] * W for _ in range(H)]
     out = [[" "] * W for _ in range(H)]
     scale = min(W / 2.0, H) * 0.42
-    lx, ly, lz = -0.5, 0.6, 0.62  # light direction (toward viewer, up-left)
+    lx, ly, lz = -0.5, 0.6, 0.62  #light direction (toward viewer, up-left)
     ln = math.sqrt(lx * lx + ly * ly + lz * lz)
     lx, ly, lz = lx / ln, ly / ln, lz / ln
     for x, y, z, nx, ny, nz, part in pts:
@@ -97,7 +94,7 @@ def main():
     if once:
         print(render(pts, 0.6, B, 80, 36, color))
         return
-    sys.stdout.write("\x1b[?25l\x1b[2J")
+    sys.stdout.write("\x1b[?25l\x1b[2J") #cleanup terminal
     try:
         while True:
             cols, rows = shutil.get_terminal_size((80, 40))
