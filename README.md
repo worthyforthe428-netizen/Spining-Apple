@@ -4,14 +4,14 @@ never you felt lonely?
 want some new expiriance...
 or frieands?
 
-~It's good because I have an spining fcking apple~
+~ It's good because I have an spining fcking apple
 - It's shiny
 - Big
 - No graphics needed
 - Terminal only
 
 # Why...???
-~Apple represanse a philosophy~
+~ Apple represanse a philosophy
 you don't need an words or a sound to feel a power of spin all over an apple inside of terminal.
 All you stress and anger would disapear...
 Wars would end just because of an apple.
