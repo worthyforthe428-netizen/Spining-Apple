@@ -12,9 +12,9 @@ or frieands?
 
 # Why...???
 ~ Apple represanse a philosophy
-you don't need an words or a sound to feel a power of spin all over an apple inside of terminal.
-All you stress and anger would disapear...
-Wars would end just because of an apple.
+- you don't need an words or a sound to feel a power of spin all over an apple inside of terminal.
+- All you stress and anger would disapear...
+- Wars would end just because of an apple.
 
 
 
