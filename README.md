@@ -1,5 +1,6 @@
 # Spining-Apple
 <img width="969" height="951" alt="Screenshot From 2026-11-30 15-45-49" src="https://github.com/user-attachments/assets/f1b275d0-2da1-4c8b-b10c-11adc4c8e71f" />
+
 # 🍎 Spinning Apple
 
 A colorful 3D apple that spins inside your terminal, drawn entirely with ASCII characters in Python.
